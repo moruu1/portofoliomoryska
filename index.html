@@ -248,7 +248,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-be
 
 <section id="proyek">
   <div class="wrap">
-    <div class="sec-head"><h2>Proyek</h2><p>Dari data mentah sampai aplikasi yang bisa dicoba.</p></div>
+    <div class="sec-head"><h2>Proyek</h2><p>Dari data mentah sampai aplikasi dan dashboard yang bisa dicoba.</p></div>
 
     <div class="case">
       <div>
@@ -324,25 +324,34 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-be
     <hr class="rule" style="margin-block:clamp(3rem,6vw,5rem)">
 
     <div class="more">
-      <figure class="shot"><img src="powerbi-dashboard.jpg" alt="Dashboard Power BI Supermarket Sales dengan kartu KPI, grafik profit, rating, dan metode pembayaran" width="1400" height="787" loading="lazy"><figcaption>Supermarket Sales Dashboard (Power BI), filter bulan Januari</figcaption></figure>
+      <figure class="shot"><img src="powerbi-sentimen-1.jpg" alt="Halaman ringkasan dashboard Power BI analisis sentimen MBG: kartu total dan persentase sentimen, donat prediksi SVM, dan perbandingan label asli" width="1141" height="652" loading="lazy"><figcaption>Halaman 1: ringkasan sentimen hasil prediksi SVM</figcaption></figure>
       <div>
-        <p class="kicker">Dashboard · Power BI</p>
-        <h2 style="font-size:clamp(1.8rem,3.6vw,2.6rem)">Supermarket Sales Dashboard</h2>
-        <p style="margin-top:1rem">Dashboard interaktif dari data penjualan supermarket untuk memantau penjualan, profit, rating pelanggan, dan metode pembayaran dalam satu layar.</p>
+        <p class="kicker">Dashboard · Power BI · lanjutan skripsi</p>
+        <h2 style="font-size:clamp(1.8rem,3.6vw,2.6rem)">Dashboard Power BI analisis sentimen MBG</h2>
+        <p style="margin-top:1rem">Hasil klasifikasi SVM pada data uji skripsi divisualisasikan dalam dashboard interaktif: ringkasan sentimen, evaluasi model, dan penelusuran tweet satu per satu. Dashboard ini melengkapi aplikasi web di atas, yang dipakai untuk prediksi, dengan sisi analisis dan evaluasinya.</p>
+        <div class="stats">
+          <div class="stat"><b>407</b><small>data uji divisualisasikan</small></div>
+          <div class="stat"><b>82,8%</b><small>akurasi pada data uji</small></div>
+          <div class="stat"><b>3</b><small>halaman dashboard</small></div>
+        </div>
         <h3 class="sub">Isi dashboard</h3>
         <ul class="dots">
-          <li>Kartu KPI: jumlah quantity, ukuran penjualan, net ukuran, dan profit</li>
-          <li>Tren profit harian dalam area chart</li>
-          <li>Rata-rata rating dan ukuran penjualan per product line</li>
-          <li>Porsi quantity per metode pembayaran: cash, credit card, e-wallet</li>
-          <li>Tabel ringkas per product line: pajak 5%, net ukuran, profit, dan GPM %</li>
-          <li>Filter gender, tipe pelanggan, dan bulan</li>
+          <li>Ringkasan: kartu total tweet dan persentase sentimen, donat prediksi SVM, distribusi label asli, dan rata-rata jumlah kata per kelas</li>
+          <li>Evaluasi: akurasi, confusion matrix, recall dan precision per kelas, serta proporsi prediksi benar dan salah</li>
+          <li>Penjelajah tweet: filter label asli, prediksi, dan status untuk menelusuri tweet yang salah diprediksi</li>
+          <li>Ukuran DAX untuk total tweet, persentase sentimen, dan akurasi</li>
+          <li>Label asli berasal dari pelabelan InSet Lexicon; satu baris tanpa teks dibuang, sehingga 407 dari 408 data uji yang ditampilkan</li>
         </ul>
-        <ul class="chips" style="margin-top:1.2rem"><li>Power BI</li><li>DAX measure</li><li>Data Visualization</li></ul>
+        <ul class="chips" style="margin-top:1.2rem"><li>Power BI</li><li>DAX measure</li><li>Data Visualization</li><li>Evaluasi Model</li></ul>
+        <p class="note" style="margin-top:1.2rem"><b>Temuan:</b> kelas Netral hanya 18 dari 407 tweet dan hampir tidak pernah terprediksi (recall 5,6%), sehingga akurasi 82,8% ditopang kelas Negatif dan Positif.</p>
       </div>
     </div>
+    <div class="pair" style="margin-top:1.2rem">
+      <figure class="shot"><img src="powerbi-sentimen-2.jpg" alt="Halaman evaluasi model dashboard Power BI: akurasi, confusion matrix, recall dan precision per kelas, serta proporsi prediksi benar dan salah" width="1141" height="646" loading="lazy"><figcaption>Halaman 2: evaluasi model, dengan confusion matrix serta recall dan precision per kelas</figcaption></figure>
+      <figure class="shot"><img src="powerbi-sentimen-3.jpg" alt="Halaman penjelajah tweet dashboard Power BI dengan filter label asli, prediksi, status, dan tabel tweet" width="1144" height="649" loading="lazy"><figcaption>Halaman 3: penjelajah tweet dengan filter label asli, prediksi, dan status</figcaption></figure>
+    </div>
 
-    <div class="more">
+    <div class="more" style="margin-top:clamp(3rem,6vw,5rem);padding-top:clamp(3rem,6vw,5rem);border-top:1px solid var(--line)">
       <div>
         <p class="kicker">Penulisan ilmiah · Universitas Gunadarma, 2025</p>
         <h2 style="font-size:clamp(1.8rem,3.6vw,2.6rem)">Analisis sentimen kasus korupsi PT Pertamina</h2>
@@ -436,7 +445,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-be
   <div class="wrap">
     <div class="sec-head"><h2>Keahlian</h2><p>Analisis data, analisis sistem, dan database.</p></div>
     <div class="skills">
-      <div><h3>Analisis data</h3><ul class="chips"><li>Python (Pandas, NumPy)</li><li>SQL</li><li>Microsoft Excel</li><li>Data Cleaning</li><li>Data Preprocessing</li><li>Data Visualization</li><li>Power BI</li></ul><p class="proof">Dibuktikan lewat: skripsi MBG, penulisan ilmiah Pertamina, dashboard Power BI.</p></div>
+      <div><h3>Analisis data</h3><ul class="chips"><li>Python (Pandas, NumPy)</li><li>SQL</li><li>Microsoft Excel</li><li>Data Cleaning</li><li>Data Preprocessing</li><li>Data Visualization</li><li>Power BI</li></ul><p class="proof">Dibuktikan lewat: skripsi MBG, penulisan ilmiah Pertamina, dashboard Power BI analisis sentimen MBG.</p></div>
       <div><h3>Machine learning &amp; text mining</h3><ul class="chips"><li>Sentiment Analysis</li><li>Text Mining</li><li>TF-IDF</li><li>SVM</li><li>Naive Bayes</li><li>GridSearchCV</li><li>Evaluasi Model</li></ul><p class="proof">Dibuktikan lewat: skripsi (SVM), penulisan ilmiah (Naive Bayes).</p></div>
       <div><h3>Database</h3><ul class="chips"><li>SQL Server</li><li>Oracle</li><li>MySQL</li><li>Perancangan Basis Data</li><li>Integrasi Data</li><li>Database Management</li></ul><p class="proof">Dibuktikan lewat: sertifikat BNSP, sertifikat Oracle dan SQL Server.</p></div>
       <div><h3>Analisis sistem</h3><ul class="chips"><li>Business Requirement Document (BRD)</li><li>Analisis Kebutuhan Bisnis</li><li>Data Mapping</li><li>UAT</li></ul><p class="proof">Dibuktikan lewat: magang System Analyst (Nov 2025 – Jan 2026).</p></div>
